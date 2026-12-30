@@ -3,64 +3,81 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Evellyn Camily</title>
+<title>Evellyn Camily | Cuidado infantil</title>
+<meta name="description" content="Cuidado infantil com Evellyn Camily. Escolha as horas, veja o valor e envie sua solicitação pelo WhatsApp.">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="hero">
-  <div class="decor" aria-hidden="true">
-    <span class="nuvem n1"></span><span class="nuvem n2"></span>
-    <span class="enfeite e1">⭐</span><span class="enfeite e2">💗</span>
-    <span class="enfeite e3">✨</span><span class="enfeite e4">💜</span>
-  </div>
-  <div class="foto-area">
-    <img class="foto" src="IMG_6367.png" alt="Foto de Evellyn Camily">
-  </div>
+<nav>
+  <a class="marca" href="#inicio">🧸 Evellyn</a>
+  <div><a href="#solicitar">Solicitar</a><a href="#galeria">Galeria</a></div>
+</nav>
+
+<header id="inicio" class="hero">
   <div class="texto">
     <h1>Evellyn Camily</h1>
-    <h2>Um jeitinho especial de cuidar e ensinar!</h2>
-    <p>Carinhosa, gentil, divertida e cheia de criatividade. Evellyn é uma pessoa alegre, inteligente e atenciosa, que adora aprender, ensinar e compartilhar momentos especiais.</p>
-    <a class="botao" href="#simulacao">Monte sua simulação</a>
+    <p class="chamada">Cuidado infantil com carinho ⭐</p>
+    <p>Carinhosa, gentil, divertida e atenciosa. Gosta de aprender, ensinar e tornar os momentos mais leves e especiais para as crianças.</p>
+    <a class="botao" href="#solicitar">Escolher horas</a>
   </div>
+  <img class="retrato" src="E2033EC6-051A-488A-8B99-63F5103D624D.jpeg" alt="Evellyn Camily">
 </header>
 
 <main>
-  <section aria-labelledby="t-qualidades">
-    <h2 id="t-qualidades">Qualidades da Evellyn 🧸</h2>
-    <ul class="cards">
-      <li><span aria-hidden="true">🧸</span><h3>Carinhosa</h3></li>
-      <li><span aria-hidden="true">🌷</span><h3>Gentil</h3></li>
-      <li><span aria-hidden="true">🎈</span><h3>Divertida</h3></li>
-      <li><span aria-hidden="true">🎨</span><h3>Criativa</h3></li>
-    </ul>
+  <section id="solicitar" aria-labelledby="titulo">
+    <h2 id="titulo">Faça sua solicitação ☁️</h2>
+    <ol class="passos"><li>Horas</li><li>Pagamento</li><li>Resumo</li></ol>
+
+    <div class="etapa" id="etapa1">
+      <h3 tabindex="-1">De quantas horas você precisa?</h3>
+      <div class="seletor">
+        <button type="button" id="menos" aria-label="Diminuir uma hora">−</button>
+        <output id="quantidade" aria-live="polite">1 hora</output>
+        <button type="button" id="mais" aria-label="Aumentar uma hora">+</button>
+      </div>
+      <p>Valor por hora: <strong>R$ 25,00</strong></p>
+      <div class="total" aria-live="polite">Valor total <strong id="total">R$ 25,00</strong></div>
+      <button type="button" class="botao" data-ir="2">Solicitar</button>
+    </div>
+
+    <form class="etapa" id="etapa2" hidden>
+      <h3 tabindex="-1">Como você prefere pagar?</h3>
+      <fieldset aria-label="Forma de pagamento">
+        <label><input type="radio" name="pagamento" value="Pix"> Pix</label>
+        <label><input type="radio" name="pagamento" value="Dinheiro"> Dinheiro</label>
+        <label><input type="radio" name="pagamento" value="Cartão de crédito"> Cartão de crédito</label>
+        <label><input type="radio" name="pagamento" value="Cartão de débito"> Cartão de débito</label>
+      </fieldset>
+      <button type="submit" class="botao" id="continuar" disabled>Continuar</button>
+      <button type="button" class="voltar" data-ir="1">Voltar</button>
+    </form>
+
+    <div class="etapa" id="etapa3" hidden>
+      <h3 tabindex="-1">Confira sua solicitação</h3>
+      <dl>
+        <div><dt>Quantidade de horas</dt><dd id="r-horas"></dd></div>
+        <div><dt>Valor por hora</dt><dd>R$ 25,00</dd></div>
+        <div><dt>Valor total</dt><dd id="r-total"></dd></div>
+        <div><dt>Pagamento</dt><dd id="r-pagamento"></dd></div>
+      </dl>
+      <button type="button" class="botao" id="confirmar">Confirmar solicitação</button>
+      <button type="button" class="voltar" data-ir="1">Alterar horas</button>
+      <button type="button" class="voltar" data-ir="2">Alterar pagamento</button>
+      <p id="status" role="status"></p>
+    </div>
   </section>
 
-  <section id="simulacao" class="simulador" aria-labelledby="t-simulador">
-    <span class="urso" aria-hidden="true">🧸</span>
-    <h2 id="t-simulador">Monte sua simulação</h2>
-    <p>Valor fictício por hora: <strong>R$ 25,00</strong></p>
-    <label for="horas">Quantas horas?</label>
-    <div class="seletor">
-      <button type="button" id="menos" aria-label="Diminuir uma hora">−</button>
-      <output id="quantidade" for="horas">1 hora</output>
-      <button type="button" id="mais" aria-label="Aumentar uma hora">+</button>
-    </div>
-    <input type="range" id="horas" min="1" max="8" step="1" value="1">
-    <div class="total" aria-live="polite">
-      <span>Total da simulação</span>
-      <strong id="total">R$ 25,00</strong>
-    </div>
-    <button type="button" class="botao" id="solicitar">Simular solicitação 💌</button>
-    <p class="aviso" id="aviso" role="status"></p>
+  <section id="galeria">
+    <h2>Galeria 💜</h2>
+    <figure>
+      <img src="4AF5CE45-7CB9-4079-B849-74B1193B0225.jpeg" alt="Fotografia da galeria" loading="lazy">
+      <figcaption>Um registro especial</figcaption>
+    </figure>
   </section>
 </main>
 
-<footer>
-  <p class="nome">Evellyn Camily</p>
-  <p>Feito com carinho 💗</p>
-  <small>Site demonstrativo. Valores fictícios.</small>
-</footer>
+<footer><p>Evellyn Camily</p><small>Feito com carinho 💗</small></footer>
 <script src="script.js"></script>
 </body>
 </html>
