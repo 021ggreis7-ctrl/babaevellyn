@@ -1,6 +1,5 @@
-// CONFIGURE AQUI: número do responsável, com código do país e DDD, só dígitos.
-// Formato: 55 + DDD + número.
-const WHATSAPP = '[WHATSAPP_DO_RESPONSÁVEL]';
+// O número do WhatsApp fica em config.js.
+const WHATSAPP = CONFIG.whatsapp;
 const VALOR_HORA = 25;
 const MAX_HORAS = 8;
 
