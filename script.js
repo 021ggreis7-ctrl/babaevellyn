@@ -1,5 +1,5 @@
-// O número do WhatsApp fica em config.js.
-const WHATSAPP = CONFIG.whatsapp;
+// WhatsApp do responsável: 55 + DDD + número, só dígitos.
+const WHATSAPP = '5592993384963';
 const VALOR_HORA = 25;
 const MAX_HORAS = 8;
 
