@@ -1,0 +1,52 @@
+:root{--rosa:#ffd6e7;--rosa-forte:#b83d79;--lilas:#e4d4ff;--uva:#553a7a;--branco:#fff;--sombra:0 10px 28px rgba(139,92,180,.18)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--uva);background:#fff8fc;line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.nome,output,.total strong{font-family:Fredoka,"Trebuchet MS",sans-serif;line-height:1.2}
+
+.hero{position:relative;display:grid;justify-items:center;text-align:center;gap:20px;padding:32px 20px 72px;background:linear-gradient(var(--lilas),var(--rosa));border-radius:0 0 50% 50%/0 0 48px 48px;overflow:hidden}
+.foto-area{position:relative;z-index:1;width:min(100%,440px);display:flex;justify-content:center}
+/* A foto mantém a proporção e a transparência originais: sem fundo, moldura ou filtro */
+.foto{display:block;max-width:100%;max-height:68vh;width:auto;height:auto}
+.texto{position:relative;z-index:1;max-width:560px}
+h1{font-size:clamp(2.5rem,12vw,4.5rem);color:var(--rosa-forte);text-shadow:0 3px 0 var(--branco)}
+.texto h2{font-size:clamp(1.3rem,5.5vw,1.8rem);margin:8px 0 12px}
+.botao{display:inline-block;margin-top:22px;padding:14px 28px;border:0;border-radius:99px;background:var(--rosa-forte);color:var(--branco);font:700 1.05rem Nunito,system-ui,sans-serif;text-decoration:none;box-shadow:var(--sombra);cursor:pointer;transition:transform .2s}
+.botao:hover{transform:translateY(-3px)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--uva);outline-offset:3px}
+
+.nuvem{position:absolute;width:120px;height:38px;border-radius:99px;background:var(--branco);opacity:.75}
+.nuvem::before{content:"";position:absolute;width:60px;height:60px;left:28px;bottom:8px;border-radius:50%;background:inherit}
+.n1{top:60px;left:-30px}.n2{top:200px;right:-35px}
+.enfeite{position:absolute;font-size:1.6rem;animation:flutuar 4s ease-in-out infinite}
+.e1{top:24px;right:12%}.e2{top:35%;left:7%;animation-delay:1s}.e3{top:45%;right:8%;animation-delay:2s}.e4{top:20px;left:14%;animation-delay:1.5s}
+
+section{max-width:760px;margin:56px auto;padding:0 20px;text-align:center;scroll-margin-top:20px}
+section h2{font-size:clamp(1.6rem,7vw,2.2rem);margin-bottom:20px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;list-style:none}
+.cards li{padding:22px 8px;background:var(--branco);border:3px solid var(--rosa);border-radius:28px;box-shadow:var(--sombra)}
+.cards li:nth-child(2),.cards li:nth-child(3){border-color:var(--lilas)}
+.cards span{display:block;font-size:3rem}
+.cards li:hover span,.cards li:active span{animation:balancar .6s ease}
+
+.simulador{position:relative;max-width:520px;margin:80px 16px 56px;padding:40px 20px 28px;background:var(--branco);border-radius:36px;box-shadow:var(--sombra)}
+@media(min-width:560px){.simulador{margin-left:auto;margin-right:auto}.cards{grid-template-columns:repeat(4,1fr)}}
+.urso{position:absolute;top:-38px;left:50%;translate:-50% 0;font-size:3.6rem}
+label{display:block;font-weight:700;margin-top:18px}
+.seletor{display:flex;justify-content:center;align-items:center;gap:18px;margin:10px 0}
+.seletor button{width:52px;height:52px;border:0;border-radius:50%;background:var(--lilas);color:var(--uva);font-size:1.8rem;cursor:pointer;touch-action:manipulation}
+.seletor button:disabled{opacity:.35;cursor:default}
+output{min-width:110px;font-size:1.5rem}
+input[type=range]{width:100%;height:36px;accent-color:var(--rosa-forte)}
+.total{margin-top:16px;padding:16px;border-radius:24px;background:var(--rosa)}
+.total strong{display:block;font-size:clamp(2.4rem,11vw,3.2rem);color:#8f2a5c}
+.pulo{animation:pular .35s ease}
+.aviso:not(:empty){margin-top:18px;padding:16px;border-radius:20px;background:var(--lilas);font-weight:700}
+
+footer{text-align:center;padding:36px 20px calc(36px + env(safe-area-inset-bottom));background:var(--lilas);border-radius:40px 40px 0 0}
+.nome{font-size:1.6rem}
+
+@keyframes flutuar{50%{transform:translateY(-10px)}}
+@keyframes balancar{33%{transform:rotate(-12deg)}66%{transform:rotate(12deg)}}
+@keyframes pular{50%{transform:scale(1.12)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
