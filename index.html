@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evellyn Camily</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="decor" aria-hidden="true">
+    <span class="nuvem n1"></span><span class="nuvem n2"></span>
+    <span class="enfeite e1">⭐</span><span class="enfeite e2">💗</span>
+    <span class="enfeite e3">✨</span><span class="enfeite e4">💜</span>
+  </div>
+  <div class="foto-area">
+    <img class="foto" src="IMG_6367.png" alt="Foto de Evellyn Camily">
+  </div>
+  <div class="texto">
+    <h1>Evellyn Camily</h1>
+    <h2>Um jeitinho especial de cuidar e ensinar!</h2>
+    <p>Carinhosa, gentil, divertida e cheia de criatividade. Evellyn é uma pessoa alegre, inteligente e atenciosa, que adora aprender, ensinar e compartilhar momentos especiais.</p>
+    <a class="botao" href="#simulacao">Monte sua simulação</a>
+  </div>
+</header>
+
+<main>
+  <section aria-labelledby="t-qualidades">
+    <h2 id="t-qualidades">Qualidades da Evellyn 🧸</h2>
+    <ul class="cards">
+      <li><span aria-hidden="true">🧸</span><h3>Carinhosa</h3></li>
+      <li><span aria-hidden="true">🌷</span><h3>Gentil</h3></li>
+      <li><span aria-hidden="true">🎈</span><h3>Divertida</h3></li>
+      <li><span aria-hidden="true">🎨</span><h3>Criativa</h3></li>
+    </ul>
+  </section>
+
+  <section id="simulacao" class="simulador" aria-labelledby="t-simulador">
+    <span class="urso" aria-hidden="true">🧸</span>
+    <h2 id="t-simulador">Monte sua simulação</h2>
+    <p>Valor fictício por hora: <strong>R$ 25,00</strong></p>
+    <label for="horas">Quantas horas?</label>
+    <div class="seletor">
+      <button type="button" id="menos" aria-label="Diminuir uma hora">−</button>
+      <output id="quantidade" for="horas">1 hora</output>
+      <button type="button" id="mais" aria-label="Aumentar uma hora">+</button>
+    </div>
+    <input type="range" id="horas" min="1" max="8" step="1" value="1">
+    <div class="total" aria-live="polite">
+      <span>Total da simulação</span>
+      <strong id="total">R$ 25,00</strong>
+    </div>
+    <button type="button" class="botao" id="solicitar">Simular solicitação 💌</button>
+    <p class="aviso" id="aviso" role="status"></p>
+  </section>
+</main>
+
+<footer>
+  <p class="nome">Evellyn Camily</p>
+  <p>Feito com carinho 💗</p>
+  <small>Site demonstrativo. Valores fictícios.</small>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
